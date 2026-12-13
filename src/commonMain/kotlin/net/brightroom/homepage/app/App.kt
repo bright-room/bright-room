@@ -24,6 +24,7 @@ import org.jetbrains.compose.resources.LanguageQualifier
 import org.jetbrains.compose.resources.LocalComposeEnvironment
 import org.jetbrains.compose.resources.RegionQualifier
 import org.jetbrains.compose.resources.ResourceEnvironment
+import org.jetbrains.compose.resources.ScriptQualifier
 import org.jetbrains.compose.resources.ThemeQualifier
 
 val LocalAppViewModel = compositionLocalOf<AppViewModel> { error("No AppViewModel provided") }
@@ -46,6 +47,7 @@ fun App() {
                 override fun rememberEnvironment(): ResourceEnvironment =
                     ResourceEnvironment(
                         language = languageQualifier,
+                        script = ScriptQualifier(""),
                         region = RegionQualifier(""),
                         theme = ThemeQualifier.selectByValue(viewModel.isDarkTheme),
                         density = DensityQualifier.selectByDensity(density.density),

@@ -1,0 +1,19 @@
+[[IgnoredVulns]]
+id = "GHSA-3g3m-2fjr-6pw4"
+ignoreUntil = 2027-03-13
+reason = "glob: Kotlin/JS のテストランナー (karma / karma-webpack / mocha / rimraf) 経由の dev 依存のみで本番バンドルには含まれない。修正版は 13.x 以上のメジャー更新で、resolution で強制すると karma が動かなくなるため一時的に除外する"
+
+[[IgnoredVulns]]
+id = "GHSA-c6wh-w8c3-cv3g"
+ignoreUntil = 2027-03-13
+reason = "glob: Kotlin/JS のテストランナー (karma / karma-webpack / mocha / rimraf) 経由の dev 依存のみで本番バンドルには含まれない。修正版は 13.x 以上のメジャー更新で、resolution で強制すると karma が動かなくなるため一時的に除外する"
+
+[[IgnoredVulns]]
+id = "GHSA-c859-jr93-m5j4"
+ignoreUntil = 2027-03-13
+reason = "minimatch: Kotlin/JS のテストランナー (glob@10 / karma-webpack / mocha) 経由の dev 依存のみで本番バンドルには含まれない。修正版は 11.x のメジャー更新で、上流の追従待ちのため一時的に除外する"
+
+[[IgnoredVulns]]
+id = "GHSA-g3hv-75wg-m249"
+ignoreUntil = 2027-03-13
+reason = "minimatch: Kotlin/JS のテストランナー (glob@10 / karma-webpack / mocha) 経由の dev 依存のみで本番バンドルには含まれない。修正版は 11.x のメジャー更新で、上流の追従待ちのため一時的に除外する"

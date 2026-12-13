@@ -58,15 +58,29 @@ kotlin {
 }
 
 rootProject.extensions.configure<YarnRootExtension> {
-    resolution("serialize-javascript", "7.0.5")
+    resolution("serialize-javascript", "7.1.3")
     resolution("webpack", "5.104.1")
     resolution("diff", "8.0.3")
-    resolution("qs", "6.16.0")
+    resolution("qs", "6.16.1")
     resolution("uuid", "11.1.1")
     resolution("webpack-dev-server", "5.2.6")
-    resolution("ws", "8.21.0")
-    resolution("fast-uri", "3.1.7")
+    resolution("ws", "8.23.0")
+    resolution("fast-uri", "3.1.9")
     resolution("js-yaml", "4.3.2")
+    resolution("body-parser", "1.20.9")
+    resolution("compression", "1.8.2")
+    resolution("cross-spawn", "7.1.1")
+    resolution("engine.io", "6.6.13")
+    resolution("follow-redirects", "1.16.2")
+    resolution("http-proxy-middleware", "2.0.12")
+    resolution("launch-editor", "2.14.2")
+    resolution("proxy-addr", "2.0.8")
+    resolution("shell-quote", "1.11.0")
+    resolution("source-map-js", "1.2.2")
+    resolution("terser", "5.51.3")
+    resolution("webpack-dev-middleware", "7.4.6")
+    resolution("websocket-driver", "0.8.3")
+    resolution("brace-expansion", "2.1.7")
 }
 
 spotless {
