@@ -64,7 +64,7 @@ rootProject.extensions.configure<YarnRootExtension> {
     resolution("qs", "6.16.1")
     resolution("uuid", "11.1.1")
     resolution("webpack-dev-server", "5.2.6")
-    resolution("ws", "8.21.0")
+    resolution("ws", "8.23.0")
     resolution("fast-uri", "3.1.9")
     resolution("js-yaml", "4.3.2")
     resolution("body-parser", "1.20.9")
